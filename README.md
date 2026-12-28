@@ -2,7 +2,7 @@
 
 Welcome to Business Insights 360 - Your Gateway to Data-Driven Decision Making!
 
-This project is a comprehensive Power BI dashboard that analyzes and visualizes key performance metrics across departments at AtliQ Hardware. It provides actionable insights into finance, sales, marketing, supply chain, and executive operations, empowering stakeholders to make informed decisions for strategic growth.
+This project is a comprehensive Power BI dashboard that analyzes and visualizes key performance metrics across departments at AtliQ Hardware. It provides actionable insights into finance, sales, marketing, and supply chain, empowering stakeholders to make informed decisions for strategic growth.
 
 ## Features
 
