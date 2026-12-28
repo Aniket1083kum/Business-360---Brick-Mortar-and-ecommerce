@@ -21,7 +21,30 @@ The dashboard gathers data from two primary sources:
 
 ## Dashboard View
 
-Business Insights 360 
+Business Insights 360 View
+
+<img width="590" height="331" alt="Business-360---Brick-Mortar-and-ecommerce" src="https://github.com/user-attachments/assets/222fad40-61f5-4cc2-a919-715c683da7b2" />
+
+Info View
+
+<img width="590" height="332" alt="Info view" src="https://github.com/user-attachments/assets/309229a3-3099-4bf4-b1f8-d64ea57116b9" />
+
+Finance View
+
+<img width="578" height="323" alt="Finance view" src="https://github.com/user-attachments/assets/eb3aef1a-1a7b-4a26-a466-3814531e967c" />
+
+Sales View
+
+<img width="581" height="326" alt="Sales view" src="https://github.com/user-attachments/assets/74c94828-cf2d-4348-8037-1e0a76d4b1df" />
+
+Marketing View
+
+<img width="580" height="323" alt="Marketing view" src="https://github.com/user-attachments/assets/e9cab779-6ca3-4a64-b79a-c8047566d141" />
+
+Supply chain View
+
+<img width="581" height="323" alt="Supply chain view" src="https://github.com/user-attachments/assets/0d10b910-4423-4f25-9ec7-83f8323846c6" />
+
 
 
 
