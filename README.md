@@ -1,1 +1,39 @@
-# Business-360---Brick-Mortar-and-ecommerce
+# Business Insights 360
+
+Welcome to Business Insights 360 - Your Gateway to Data-Driven Decision Making!
+
+This project is a comprehensive Power BI dashboard that analyzes and visualizes key performance metrics across departments at AtliQ Hardware. It provides actionable insights into finance, sales, marketing, supply chain, and executive operations, empowering stakeholders to make informed decisions for strategic growth.
+
+## Features
+
+- **Finance View**: Explore P&L statements, product analysis, and net sales trends.
+- **Sales View**: Dive into customer and product performance with dynamic charts and filters.
+- **Marketing View**: Gain insights into product and regional performance metrics.
+- **Supply Chain View**: Analyze forecast accuracy and net error metrics.
+
+
+## Data Sources
+
+The dashboard gathers data from two primary sources:
+
+1. **Excel/CSV Files**: Targets and Market Share data, along with related information, are collected from Excel and CSV files.
+2. **MySQL Database**: Essential facts and dimensions for all departments are pulled from a MySQL database.
+
+## Dashboard View
+
+Business Insights 360 
+
+
+
+
+## Skills Learned
+
+- Power BI data modeling
+- DAX calculations
+- Compelling visualization techniques
+- Data interpretation
+- Dashboard design principles
+- User-centric design
+- Stakeholder communication
+- File size optimization using DAX Studio
+- Data integration from various sources like Excel/CSV files, MySQL database, etc.
