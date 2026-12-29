@@ -43,7 +43,8 @@ Marketing View
 
 Supply chain View
 
-<img width="581" height="323" alt="Supply chain view" src="https://github.com/user-attachments/assets/0d10b910-4423-4f25-9ec7-83f8323846c6" />
+<img width="581" height="327" alt="Supply chain  view" src="https://github.com/user-attachments/assets/07f36af3-1d0c-414c-b381-304b351bf218" />
+
 
 
 
